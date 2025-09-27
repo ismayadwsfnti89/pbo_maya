@@ -1,0 +1,16 @@
+C:\pbo_maya\LATIHAN1\LATIHAN1\bin\Debug\net8.0-windows\LATIHAN1.exe
+C:\pbo_maya\LATIHAN1\LATIHAN1\bin\Debug\net8.0-windows\LATIHAN1.deps.json
+C:\pbo_maya\LATIHAN1\LATIHAN1\bin\Debug\net8.0-windows\LATIHAN1.runtimeconfig.json
+C:\pbo_maya\LATIHAN1\LATIHAN1\bin\Debug\net8.0-windows\LATIHAN1.dll
+C:\pbo_maya\LATIHAN1\LATIHAN1\bin\Debug\net8.0-windows\LATIHAN1.pdb
+C:\pbo_maya\LATIHAN1\LATIHAN1\obj\Debug\net8.0-windows\LATIHAN1.Form1.resources
+C:\pbo_maya\LATIHAN1\LATIHAN1\obj\Debug\net8.0-windows\LATIHAN1.csproj.GenerateResource.cache
+C:\pbo_maya\LATIHAN1\LATIHAN1\obj\Debug\net8.0-windows\LATIHAN1.GeneratedMSBuildEditorConfig.editorconfig
+C:\pbo_maya\LATIHAN1\LATIHAN1\obj\Debug\net8.0-windows\LATIHAN1.AssemblyInfoInputs.cache
+C:\pbo_maya\LATIHAN1\LATIHAN1\obj\Debug\net8.0-windows\LATIHAN1.AssemblyInfo.cs
+C:\pbo_maya\LATIHAN1\LATIHAN1\obj\Debug\net8.0-windows\LATIHAN1.csproj.CoreCompileInputs.cache
+C:\pbo_maya\LATIHAN1\LATIHAN1\obj\Debug\net8.0-windows\LATIHAN1.dll
+C:\pbo_maya\LATIHAN1\LATIHAN1\obj\Debug\net8.0-windows\refint\LATIHAN1.dll
+C:\pbo_maya\LATIHAN1\LATIHAN1\obj\Debug\net8.0-windows\LATIHAN1.pdb
+C:\pbo_maya\LATIHAN1\LATIHAN1\obj\Debug\net8.0-windows\LATIHAN1.genruntimeconfig.cache
+C:\pbo_maya\LATIHAN1\LATIHAN1\obj\Debug\net8.0-windows\ref\LATIHAN1.dll

@@ -1,0 +1,16 @@
+C:\Users\MyPC PRO\OneDrive\pbo_maya\Jual_pulsa\Jual_pulsa\bin\Debug\net8.0-windows\Jual_pulsa.exe
+C:\Users\MyPC PRO\OneDrive\pbo_maya\Jual_pulsa\Jual_pulsa\bin\Debug\net8.0-windows\Jual_pulsa.deps.json
+C:\Users\MyPC PRO\OneDrive\pbo_maya\Jual_pulsa\Jual_pulsa\bin\Debug\net8.0-windows\Jual_pulsa.runtimeconfig.json
+C:\Users\MyPC PRO\OneDrive\pbo_maya\Jual_pulsa\Jual_pulsa\bin\Debug\net8.0-windows\Jual_pulsa.dll
+C:\Users\MyPC PRO\OneDrive\pbo_maya\Jual_pulsa\Jual_pulsa\bin\Debug\net8.0-windows\Jual_pulsa.pdb
+C:\Users\MyPC PRO\OneDrive\pbo_maya\Jual_pulsa\Jual_pulsa\obj\Debug\net8.0-windows\Jual_pulsa.Form1.resources
+C:\Users\MyPC PRO\OneDrive\pbo_maya\Jual_pulsa\Jual_pulsa\obj\Debug\net8.0-windows\Jual_pulsa.csproj.GenerateResource.cache
+C:\Users\MyPC PRO\OneDrive\pbo_maya\Jual_pulsa\Jual_pulsa\obj\Debug\net8.0-windows\Jual_pulsa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MyPC PRO\OneDrive\pbo_maya\Jual_pulsa\Jual_pulsa\obj\Debug\net8.0-windows\Jual_pulsa.AssemblyInfoInputs.cache
+C:\Users\MyPC PRO\OneDrive\pbo_maya\Jual_pulsa\Jual_pulsa\obj\Debug\net8.0-windows\Jual_pulsa.AssemblyInfo.cs
+C:\Users\MyPC PRO\OneDrive\pbo_maya\Jual_pulsa\Jual_pulsa\obj\Debug\net8.0-windows\Jual_pulsa.csproj.CoreCompileInputs.cache
+C:\Users\MyPC PRO\OneDrive\pbo_maya\Jual_pulsa\Jual_pulsa\obj\Debug\net8.0-windows\Jual_pulsa.dll
+C:\Users\MyPC PRO\OneDrive\pbo_maya\Jual_pulsa\Jual_pulsa\obj\Debug\net8.0-windows\refint\Jual_pulsa.dll
+C:\Users\MyPC PRO\OneDrive\pbo_maya\Jual_pulsa\Jual_pulsa\obj\Debug\net8.0-windows\Jual_pulsa.pdb
+C:\Users\MyPC PRO\OneDrive\pbo_maya\Jual_pulsa\Jual_pulsa\obj\Debug\net8.0-windows\Jual_pulsa.genruntimeconfig.cache
+C:\Users\MyPC PRO\OneDrive\pbo_maya\Jual_pulsa\Jual_pulsa\obj\Debug\net8.0-windows\ref\Jual_pulsa.dll

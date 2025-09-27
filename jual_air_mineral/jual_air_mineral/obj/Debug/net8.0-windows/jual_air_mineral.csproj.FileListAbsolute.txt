@@ -1,0 +1,16 @@
+C:\Users\MyPC PRO\OneDrive\pbo_maya\jual_air_mineral\jual_air_mineral\bin\Debug\net8.0-windows\jual_air_mineral.exe
+C:\Users\MyPC PRO\OneDrive\pbo_maya\jual_air_mineral\jual_air_mineral\bin\Debug\net8.0-windows\jual_air_mineral.deps.json
+C:\Users\MyPC PRO\OneDrive\pbo_maya\jual_air_mineral\jual_air_mineral\bin\Debug\net8.0-windows\jual_air_mineral.runtimeconfig.json
+C:\Users\MyPC PRO\OneDrive\pbo_maya\jual_air_mineral\jual_air_mineral\bin\Debug\net8.0-windows\jual_air_mineral.dll
+C:\Users\MyPC PRO\OneDrive\pbo_maya\jual_air_mineral\jual_air_mineral\bin\Debug\net8.0-windows\jual_air_mineral.pdb
+C:\Users\MyPC PRO\OneDrive\pbo_maya\jual_air_mineral\jual_air_mineral\obj\Debug\net8.0-windows\jual_air_mineral.Form1.resources
+C:\Users\MyPC PRO\OneDrive\pbo_maya\jual_air_mineral\jual_air_mineral\obj\Debug\net8.0-windows\jual_air_mineral.csproj.GenerateResource.cache
+C:\Users\MyPC PRO\OneDrive\pbo_maya\jual_air_mineral\jual_air_mineral\obj\Debug\net8.0-windows\jual_air_mineral.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MyPC PRO\OneDrive\pbo_maya\jual_air_mineral\jual_air_mineral\obj\Debug\net8.0-windows\jual_air_mineral.AssemblyInfoInputs.cache
+C:\Users\MyPC PRO\OneDrive\pbo_maya\jual_air_mineral\jual_air_mineral\obj\Debug\net8.0-windows\jual_air_mineral.AssemblyInfo.cs
+C:\Users\MyPC PRO\OneDrive\pbo_maya\jual_air_mineral\jual_air_mineral\obj\Debug\net8.0-windows\jual_air_mineral.csproj.CoreCompileInputs.cache
+C:\Users\MyPC PRO\OneDrive\pbo_maya\jual_air_mineral\jual_air_mineral\obj\Debug\net8.0-windows\jual_air_mineral.dll
+C:\Users\MyPC PRO\OneDrive\pbo_maya\jual_air_mineral\jual_air_mineral\obj\Debug\net8.0-windows\refint\jual_air_mineral.dll
+C:\Users\MyPC PRO\OneDrive\pbo_maya\jual_air_mineral\jual_air_mineral\obj\Debug\net8.0-windows\jual_air_mineral.pdb
+C:\Users\MyPC PRO\OneDrive\pbo_maya\jual_air_mineral\jual_air_mineral\obj\Debug\net8.0-windows\jual_air_mineral.genruntimeconfig.cache
+C:\Users\MyPC PRO\OneDrive\pbo_maya\jual_air_mineral\jual_air_mineral\obj\Debug\net8.0-windows\ref\jual_air_mineral.dll

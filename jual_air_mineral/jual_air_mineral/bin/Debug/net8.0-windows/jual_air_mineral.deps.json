@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "jual_air_mineral/1.0.0": {
+        "runtime": {
+          "jual_air_mineral.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "jual_air_mineral/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

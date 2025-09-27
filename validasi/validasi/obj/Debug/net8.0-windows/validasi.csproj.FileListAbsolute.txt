@@ -1,0 +1,32 @@
+C:\pbo_maya\validasi\validasi\bin\Debug\net8.0-windows\validasi.exe
+C:\pbo_maya\validasi\validasi\bin\Debug\net8.0-windows\validasi.deps.json
+C:\pbo_maya\validasi\validasi\bin\Debug\net8.0-windows\validasi.runtimeconfig.json
+C:\pbo_maya\validasi\validasi\bin\Debug\net8.0-windows\validasi.dll
+C:\pbo_maya\validasi\validasi\bin\Debug\net8.0-windows\validasi.pdb
+C:\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.Form1.resources
+C:\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.csproj.GenerateResource.cache
+C:\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.GeneratedMSBuildEditorConfig.editorconfig
+C:\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.AssemblyInfoInputs.cache
+C:\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.AssemblyInfo.cs
+C:\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.csproj.CoreCompileInputs.cache
+C:\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.dll
+C:\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\refint\validasi.dll
+C:\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.pdb
+C:\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.genruntimeconfig.cache
+C:\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\ref\validasi.dll
+C:\Users\MyPC PRO\OneDrive\pbo_maya\validasi\validasi\bin\Debug\net8.0-windows\validasi.exe
+C:\Users\MyPC PRO\OneDrive\pbo_maya\validasi\validasi\bin\Debug\net8.0-windows\validasi.deps.json
+C:\Users\MyPC PRO\OneDrive\pbo_maya\validasi\validasi\bin\Debug\net8.0-windows\validasi.runtimeconfig.json
+C:\Users\MyPC PRO\OneDrive\pbo_maya\validasi\validasi\bin\Debug\net8.0-windows\validasi.dll
+C:\Users\MyPC PRO\OneDrive\pbo_maya\validasi\validasi\bin\Debug\net8.0-windows\validasi.pdb
+C:\Users\MyPC PRO\OneDrive\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.Form1.resources
+C:\Users\MyPC PRO\OneDrive\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.csproj.GenerateResource.cache
+C:\Users\MyPC PRO\OneDrive\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MyPC PRO\OneDrive\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.AssemblyInfoInputs.cache
+C:\Users\MyPC PRO\OneDrive\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.AssemblyInfo.cs
+C:\Users\MyPC PRO\OneDrive\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.csproj.CoreCompileInputs.cache
+C:\Users\MyPC PRO\OneDrive\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.dll
+C:\Users\MyPC PRO\OneDrive\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\refint\validasi.dll
+C:\Users\MyPC PRO\OneDrive\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.pdb
+C:\Users\MyPC PRO\OneDrive\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\validasi.genruntimeconfig.cache
+C:\Users\MyPC PRO\OneDrive\pbo_maya\validasi\validasi\obj\Debug\net8.0-windows\ref\validasi.dll

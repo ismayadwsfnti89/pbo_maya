@@ -1,0 +1,14 @@
+C:\pbo_maya\latihan1_WindowsForm\latihan1_WindowsForm\bin\Debug\net8.0\latihan1_WindowsForm.exe
+C:\pbo_maya\latihan1_WindowsForm\latihan1_WindowsForm\bin\Debug\net8.0\latihan1_WindowsForm.deps.json
+C:\pbo_maya\latihan1_WindowsForm\latihan1_WindowsForm\bin\Debug\net8.0\latihan1_WindowsForm.runtimeconfig.json
+C:\pbo_maya\latihan1_WindowsForm\latihan1_WindowsForm\bin\Debug\net8.0\latihan1_WindowsForm.dll
+C:\pbo_maya\latihan1_WindowsForm\latihan1_WindowsForm\bin\Debug\net8.0\latihan1_WindowsForm.pdb
+C:\pbo_maya\latihan1_WindowsForm\latihan1_WindowsForm\obj\Debug\net8.0\latihan1_WindowsForm.GeneratedMSBuildEditorConfig.editorconfig
+C:\pbo_maya\latihan1_WindowsForm\latihan1_WindowsForm\obj\Debug\net8.0\latihan1_WindowsForm.AssemblyInfoInputs.cache
+C:\pbo_maya\latihan1_WindowsForm\latihan1_WindowsForm\obj\Debug\net8.0\latihan1_WindowsForm.AssemblyInfo.cs
+C:\pbo_maya\latihan1_WindowsForm\latihan1_WindowsForm\obj\Debug\net8.0\latihan1_WindowsForm.csproj.CoreCompileInputs.cache
+C:\pbo_maya\latihan1_WindowsForm\latihan1_WindowsForm\obj\Debug\net8.0\latihan1_WindowsForm.dll
+C:\pbo_maya\latihan1_WindowsForm\latihan1_WindowsForm\obj\Debug\net8.0\refint\latihan1_WindowsForm.dll
+C:\pbo_maya\latihan1_WindowsForm\latihan1_WindowsForm\obj\Debug\net8.0\latihan1_WindowsForm.pdb
+C:\pbo_maya\latihan1_WindowsForm\latihan1_WindowsForm\obj\Debug\net8.0\latihan1_WindowsForm.genruntimeconfig.cache
+C:\pbo_maya\latihan1_WindowsForm\latihan1_WindowsForm\obj\Debug\net8.0\ref\latihan1_WindowsForm.dll

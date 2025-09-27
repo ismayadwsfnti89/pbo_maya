@@ -1,0 +1,16 @@
+C:\Users\MyPC PRO\OneDrive\pbo_maya\penjualan_minuman\penjualan_minuman\bin\Debug\net8.0-windows\penjualan_minuman.exe
+C:\Users\MyPC PRO\OneDrive\pbo_maya\penjualan_minuman\penjualan_minuman\bin\Debug\net8.0-windows\penjualan_minuman.deps.json
+C:\Users\MyPC PRO\OneDrive\pbo_maya\penjualan_minuman\penjualan_minuman\bin\Debug\net8.0-windows\penjualan_minuman.runtimeconfig.json
+C:\Users\MyPC PRO\OneDrive\pbo_maya\penjualan_minuman\penjualan_minuman\bin\Debug\net8.0-windows\penjualan_minuman.dll
+C:\Users\MyPC PRO\OneDrive\pbo_maya\penjualan_minuman\penjualan_minuman\bin\Debug\net8.0-windows\penjualan_minuman.pdb
+C:\Users\MyPC PRO\OneDrive\pbo_maya\penjualan_minuman\penjualan_minuman\obj\Debug\net8.0-windows\penjualan_minuman.csproj.GenerateResource.cache
+C:\Users\MyPC PRO\OneDrive\pbo_maya\penjualan_minuman\penjualan_minuman\obj\Debug\net8.0-windows\penjualan_minuman.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MyPC PRO\OneDrive\pbo_maya\penjualan_minuman\penjualan_minuman\obj\Debug\net8.0-windows\penjualan_minuman.AssemblyInfoInputs.cache
+C:\Users\MyPC PRO\OneDrive\pbo_maya\penjualan_minuman\penjualan_minuman\obj\Debug\net8.0-windows\penjualan_minuman.AssemblyInfo.cs
+C:\Users\MyPC PRO\OneDrive\pbo_maya\penjualan_minuman\penjualan_minuman\obj\Debug\net8.0-windows\penjualan_minuman.csproj.CoreCompileInputs.cache
+C:\Users\MyPC PRO\OneDrive\pbo_maya\penjualan_minuman\penjualan_minuman\obj\Debug\net8.0-windows\penjualan_minuman.dll
+C:\Users\MyPC PRO\OneDrive\pbo_maya\penjualan_minuman\penjualan_minuman\obj\Debug\net8.0-windows\refint\penjualan_minuman.dll
+C:\Users\MyPC PRO\OneDrive\pbo_maya\penjualan_minuman\penjualan_minuman\obj\Debug\net8.0-windows\penjualan_minuman.pdb
+C:\Users\MyPC PRO\OneDrive\pbo_maya\penjualan_minuman\penjualan_minuman\obj\Debug\net8.0-windows\penjualan_minuman.genruntimeconfig.cache
+C:\Users\MyPC PRO\OneDrive\pbo_maya\penjualan_minuman\penjualan_minuman\obj\Debug\net8.0-windows\ref\penjualan_minuman.dll
+C:\Users\MyPC PRO\OneDrive\pbo_maya\penjualan_minuman\penjualan_minuman\obj\Debug\net8.0-windows\penjualan_minuman.Form1.resources

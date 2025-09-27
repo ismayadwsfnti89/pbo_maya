@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "latihan1_WindowsForm/1.0.0": {
+        "runtime": {
+          "latihan1_WindowsForm.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "latihan1_WindowsForm/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

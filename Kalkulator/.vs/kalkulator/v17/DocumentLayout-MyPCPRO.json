@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MyPC PRO\\OneDrive\\pbo_maya\\Kalkulator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8609C49E-FBCC-4F17-9B70-ED1C5FFE802E}|kalkulator\\kalkulator.csproj|c:\\users\\mypc pro\\onedrive\\pbo_maya\\kalkulator\\kalkulator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8609C49E-FBCC-4F17-9B70-ED1C5FFE802E}|kalkulator\\kalkulator.csproj|solutionrelative:kalkulator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\MyPC PRO\\OneDrive\\pbo_maya\\Kalkulator\\kalkulator\\Form1.cs",
+              "RelativeDocumentMoniker": "kalkulator\\Form1.cs",
+              "ToolTip": "C:\\Users\\MyPC PRO\\OneDrive\\pbo_maya\\Kalkulator\\kalkulator\\Form1.cs [Design]",
+              "RelativeToolTip": "kalkulator\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T04:19:39.061Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
